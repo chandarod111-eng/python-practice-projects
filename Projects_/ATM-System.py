@@ -96,7 +96,7 @@ def show_summary(balance, transactions):
 
 
 def main():
-    global balance
+    
     while True:
         print("\n[1] - Deposit")
         print("[2] - Withdraw")
@@ -121,6 +121,5 @@ def main():
             break
         else:
             print("Invalid choice! Please choose between (1-6).")
-
-if __name__ == "__main__":
-    main()
+            
+ main()
